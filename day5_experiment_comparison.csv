@@ -1,0 +1,3 @@
+configuration,hit@1,hit@3,hit@5,MRR
+Config A — Day 4 chunk size,0.55,0.7,0.75,0.635
+Config B — 300 tokens / 50 overlap,0.5,0.7,0.7,0.575

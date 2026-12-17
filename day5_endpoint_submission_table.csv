@@ -1,0 +1,7 @@
+Endpoint,Status codes,Tested (Y/N)
+GET /health,200,Y — test_api.py
+POST /search,"200, 401, 503, 422",Run against local API
+GET /documents,"200, 401, 503",Run against local API
+POST /documents,"200, 400, 401, 415, 503",Y — upload error tests; successful indexing needs a real upload
+DELETE /documents/{source},"200, 401, 503",Run against local API
+POST /search/batch,"200, 401, 503, 422",Run against local API
