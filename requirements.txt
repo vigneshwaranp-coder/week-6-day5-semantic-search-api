@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+httpx
+pytest
+qdrant-client
+sentence-transformers
+pandas
+numpy
+tqdm
+pymupdf
+python-docx
+python-dotenv

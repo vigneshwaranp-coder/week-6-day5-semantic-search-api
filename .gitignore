@@ -1,0 +1,17 @@
+# Python cache and test files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+# Virtual environments and secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+# Local databases, embedding cache and temporary files
+qdrant_storage/
+data/embedding_cache/
+*.log
+*.tmp
